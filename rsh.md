@@ -18,7 +18,7 @@ But now, It's a lot more simple by using `dockerctl rsh`:
 
 ```sh
 # boom!
-@master: dockerctl rsh SERVICE_NAME -- COMMAND ARGS...
+@master: dockerctl rsh SERVICE_NAME COMMAND -- ARGS...
 ```
 
 `dockerctl rsh` will open a nice prompt to ask you to choose if the replicas greater than one:
