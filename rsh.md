@@ -1,9 +1,6 @@
 Basically, when you are opening a shell session of a Docker Swarm service, you have to do something like this:
 
 ```sh
-# get the exactly service name
-@master: docker service ls | grep SOME_PART_OF_SERVICE_NAME
-
 # find which node the container is running
 @master: docker service ps SERVICE_NAME -f desired-state=running --no-trunc
 
@@ -20,9 +17,6 @@ Basically, when you are opening a shell session of a Docker Swarm service, you h
 But now, It's a lot more simple by using `dockerctl rsh`:
 
 ```sh
-# get the exactly service name
-@master: docker service ls | grep SOME_PART_OF_SERVICE_NAME
-
 # boom!
 @master: dockerctl rsh SERVICE_NAME -- COMMAND ARGS...
 ```
