@@ -1,23 +1,23 @@
 Basically, when you are opening a shell session of a Docker Swarm service, you have to do something like this:
 
 ```sh
-# find which node the container is running
+# Find which node the container is running
 @master: docker service ps SERVICE_NAME -f desired-state=running --no-trunc
 
-# get the ip of the node the container is running
+# Get the ip of the node the container is running
 @master: docker inspect NODE_NAME | grep Addr 
 
-# try to connect to the node. Personally, I use ssh.
+# Try to connect to the node. Personally, I use ssh.
 @master: ssh NODE_IP
 
-# execute 'docker exec'
+# Execute 'docker exec'
 @node: docker exec -it SERVICE_NAME.CONTAINER_ID COMMAND ARGS...
 ```
 
 But now, It's a lot more simple by using `dockerctl rsh`:
 
 ```sh
-# boom!
+# Boom!
 @master: dockerctl rsh SERVICE_NAME COMMAND -- ARGS...
 ```
 
