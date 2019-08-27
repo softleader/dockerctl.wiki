@@ -17,7 +17,7 @@ Basically, when you are opening a shell session of a Docker Swarm service, you h
 @node: docker exec -it SERVICE_NAME.CONTAINER_ID COMMAND ARGS...
 ```
 
-but now, It's a lot more simple using `dockerctl rsh`:
+But now, It's a lot more simple by using `dockerctl rsh`:
 
 ```sh
 # get the exactly service name
