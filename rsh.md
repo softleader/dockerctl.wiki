@@ -24,7 +24,7 @@ But now, It's a lot more simple by using `dockerctl rsh`:
 `dockerctl rsh` will open a nice prompt to ask you to choose if the replicas greater than one:
 
 ```sh
-@master: dockerctl rsh SERVICE_NAME -- bash
+@master: dockerctl rsh SERVICE_NAME bash
 Use the arrow keys to navigate: ↓ ↑ → ←  and / toggles search
 Select one container to start a shell session?
   ▸ my-service.1	my-node-1
