@@ -8,7 +8,7 @@ Basically, when you are opening a shell session of a Docker Swarm service, you h
 @master: docker inspect NODE_NAME | grep Addr 
 
 # Try to get to the node. Personally, I use ssh.
-@master: ssh NODE_IP
+@master: ssh NODE_ADDR
 
 # Execute 'docker exec'
 @node: docker exec -it SERVICE_NAME.CONTAINER_ID COMMAND ARGS...
