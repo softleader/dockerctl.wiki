@@ -7,7 +7,7 @@ Basically, when you are opening a shell session of a Docker Swarm service, you h
 # Get the ip of the node the container is running
 @master: docker inspect NODE_NAME | grep Addr 
 
-# Try to connect to the node. Personally, I use ssh.
+# Try to get to the node. Personally, I use ssh.
 @master: ssh NODE_IP
 
 # Execute 'docker exec'
@@ -21,7 +21,7 @@ But now, It's a lot more simple by using `dockerctl rsh`:
 @master: dockerctl rsh SERVICE_NAME COMMAND -- ARGS...
 ```
 
-`dockerctl rsh` will open a nice prompt to ask you to choose if the replicas greater than one:
+`dockerctl rsh` will open a nice prompt to ask you to choose if the replicas > 1:
 
 ```sh
 @master: dockerctl rsh SERVICE_NAME COMMAND
