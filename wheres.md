@@ -37,7 +37,7 @@ qka1mkhm7154         \_ my-service.1   my-image:v2.4.25   sleader74             
 -- More --
 ```
 
-Too many information here, and most of the some I just need to find out where the *running* container is! but what troubles me is the running containers are not always show on the very top!!
+Too many information here! Most of the time I just need to find out where the *running* container is! but what troubles me is the running containers are not always show on the very top!!
 
 So this is what `docker wheres` will help you there:
 
