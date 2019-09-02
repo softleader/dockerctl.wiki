@@ -31,4 +31,4 @@ Select one container to start a shell session?
     my-service.2	my-node-2
 ```
 
-Run `dockerctl rsh --help` for more information.
+Run `dockerctl rsh --help` for more information and usage example.
