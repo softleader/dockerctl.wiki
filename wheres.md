@@ -66,6 +66,9 @@ Passing `--output` to specify output format, choose one of `json` (default), `ya
 
 ```
 docker wheres 167w8hmao1xc -o wide
+ID                        NAME          IMAGE            NODE            DESIRED STATE CURRENT STATE       ERROR PORTS
+7htbdlehhi928ekyds9f63whi my-service.1  my-image:v2.5.1  sladmin-91      Running       Running 10 days ago
+yxms1el57xc2eltq17jf8gmkf my-service.2  my-image:v2.5.1  swarm-worker-97 Running       Running 10 days ago
 ```
 
 Run `dockerctl wheres --help` for more information and usage example.
