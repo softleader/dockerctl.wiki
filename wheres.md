@@ -62,4 +62,10 @@ Ports: ""
 
 Simple & clean output!
 
+Passing `--output` to specify output format, choose one of `json` (default), `yaml`, `wide`, e.g.
+
+```
+docker wheres 167w8hmao1xc -o wide
+```
+
 Run `dockerctl wheres --help` for more information and usage example.
