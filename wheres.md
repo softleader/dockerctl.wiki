@@ -42,9 +42,22 @@ So this is what `docker wheres` will help you there:
 
 ```
 $ docker wheres 167w8hmao1xc
-ID                        NAME          IMAGE            NODE            DESIRED STATE CURRENT STATE       ERROR PORTS
-7htbdlehhi928ekyds9f63whi my-service.1  my-image:v2.5.1  sladmin-91      Running       Running 10 days ago
-yxms1el57xc2eltq17jf8gmkf my-service.2  my-image:v2.5.1  swarm-worker-97 Running       Running 10 days ago
+ID: 7htbdlehhi928ekyds9f63whi
+Name: my-service.1
+Image: my-image:v2.5.1
+Node: sladmin-91
+DesiredState: Running
+CurrentState: Running 10 days ago
+Error: ""
+Ports: ""
+ID: yxms1el57xc2eltq17jf8gmkf
+Name: my-service-54350-svc_uw-rpc.2
+Image: my-image:v2.5.1
+Node: sladmin-91
+DesiredState: Running
+CurrentState: Running 10 days ago
+Error: ""
+Ports: ""
 ```
 
 Simple & clean output!
